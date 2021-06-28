@@ -7,3 +7,7 @@ Teeup, a Meetup clone, is a website where golfers can get groups, plan and parti
 # [Database Schema](https://github.com/Bsnernier/teeup/wiki/Database-Schema)
 
 Schema of the PostgresQL database
+
+# MVP Feature List(https://github.com/Bsnernier/teeup/wiki/MVP-Feature-List)
+
+List of features needed for the minimum viable product, MVP
